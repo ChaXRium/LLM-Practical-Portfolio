@@ -14,7 +14,7 @@ Tools: Python, Pandas, NumPy, NLTK, scikit-learn, Matplotlib
 ### 1. Download and load the dataset
 The three files were joined into one table with the columns `text`, `label` and `source`. After removing duplicate and missing rows, 2,983 sentences were left: 1,493 negative and 1,490 positive, so the classes are almost perfectly balanced. I read the files with `cp1252` encoding.
 
-![Data loaded](screenshots/01-data-loaded.png)
+![Data loaded](Lab_01-Machine_Learning/Screenshots/01-data-loaded.png.png)
 
 ### 2. Preprocessing
 `clean_text()` lowercases the text, removes URLs, numbers and punctuation, and collapses extra spaces. The result is stored in a new `clean_text` column. One sentence became empty after cleaning and was dropped, which left 2,982 sentences.
