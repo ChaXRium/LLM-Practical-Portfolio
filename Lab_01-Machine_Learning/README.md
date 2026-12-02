@@ -47,7 +47,7 @@ I cleaned new sentences in the same way and classified them with the Logistic Re
 TF-IDF instead of plain counts, accuracy per source site, and a look at the wrong predictions.
 
 ![TF-IDF comparison](Screenshots/09-tfidf-comparison.png)
-![Per source and errors](Screenshots/10-per-source-and-errors.png)
+![Per source and errors](Screenshots/10-per-source-and-errors.png)(Screenshots/10-errors.png)
 
 ### How to run
 ```
