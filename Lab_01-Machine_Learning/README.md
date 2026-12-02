@@ -19,35 +19,35 @@ The three files were joined into one table with the columns `text`, `label` and 
 ### 2. Preprocessing
 `clean_text()` lowercases the text, removes URLs, numbers and punctuation, and collapses extra spaces. The result is stored in a new `clean_text` column. One sentence became empty after cleaning and was dropped, which left 2,982 sentences.
 
-![Original vs cleaned](screenshots/02-original-vs-clean.png)
+![Original vs cleaned](Screenshots/02-original-vs-clean.png)
 
 ### 3. Explore the text
 I printed positive and negative examples and plotted the most frequent words for each class (stop words removed for this chart only).
 
-![Examples](screenshots/03-examples.png)
-![Top words](screenshots/04-top-words.png)
+![Examples](Screenshots/03-examples.png)
+![Top words](Screenshots/04-top-words.png)
 
 ### 4-5. Split and Bag-of-Words
 80/20 stratified split: 2,385 training and 597 test sentences. `CountVectorizer` was fitted on the training set only, so no test information leaks in. The vocabulary has 4,576 words.
 
-![Split and BoW](screenshots/05-split-and-bow.png)
+![Split and BoW](Screenshots/05-split-and-bow.png)
 
 ### 6-7. Train and evaluate
 Logistic Regression and Linear SVM, scored with accuracy, precision, recall and F1.
 
-![Evaluation table](screenshots/06-evaluation-table.png)
-![Report and confusion matrix](screenshots/07-report-confusion-matrix.png)
+![Evaluation table](Screenshots/06-evaluation-table.png)
+![Report and confusion matrix](Screenshots/07-report-confusion-matrix.png)
 
 ### 8. New sentences
 I cleaned new sentences in the same way and classified them with the Logistic Regression (BoW) model. First five ordinary sentences, then four harder ones with negation, sarcasm and a mixed opinion.
 
-![New sentences](screenshots/08-new-sentences.png)
+![New sentences](Screenshots/08-new-sentences.png)
 
 ### Extras
 TF-IDF instead of plain counts, accuracy per source site, and a look at the wrong predictions.
 
-![TF-IDF comparison](screenshots/09-tfidf-comparison.png)
-![Per source and errors](screenshots/10-per-source-and-errors.png)
+![TF-IDF comparison](Screenshots/09-tfidf-comparison.png)
+![Per source and errors](Screenshots/10-per-source-and-errors.png)
 
 ### How to run
 ```
