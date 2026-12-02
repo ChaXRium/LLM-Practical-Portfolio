@@ -39,7 +39,7 @@ Logistic Regression and Linear SVM, scored with accuracy, precision, recall and 
 ![Report and confusion matrix](screenshots/07-report-confusion-matrix.png)
 
 ### 8. New sentences
-I cleaned new sentences in the same way and classified them with the Logistic Regression model.
+I cleaned new sentences in the same way and classified them with the Logistic Regression (BoW) model. First five ordinary sentences, then four harder ones with negation, sarcasm and a mixed opinion.
 
 ![New sentences](screenshots/08-new-sentences.png)
 
@@ -85,6 +85,15 @@ New sentences (Logistic Regression + BoW):
 | The battery lasts all day and the screen is great. | positive |
 | Service was slow and the pizza was cold. | negative |
 
+Harder sentences (Logistic Regression + BoW):
+
+| Sentence | Prediction | Right answer |
+|---|---|---|
+| The service was not bad at all. | negative | positive (wrong) |
+| Great, another delay. Just what I needed. | positive | negative, it is sarcasm (wrong) |
+| The plot was boring but the acting was brilliant. | negative | mixed, no single right answer |
+| I would not recommend this to anyone. | negative | negative (correct) |
+
 ## Observations
 The best result was Linear SVM with TF-IDF (accuracy 0.812, F1 0.813), but all four models are within about 1.5 percentage points of each other (0.797 to 0.812). With 597 test sentences, one sentence is about 0.17 percentage points, so these gaps are only a few sentences and I would not say one model is clearly better. TF-IDF helped the SVM a little but made Logistic Regression slightly worse. The main limit is the representation, not the choice of classifier.
 
@@ -94,7 +103,7 @@ Accuracy was highest on Yelp (0.815) and lowest on IMDB (0.780). The reason migh
 
 Looking at the wrong predictions, several negative sentences contain no obviously negative word ("The screen does get smudged easily...", "the drinks are WEAK", "shouting on the telephone gets old"), and several positive ones use less common words ("Raw and sublimely moving", "completely delightful"). I did not check whether those words are in the training vocabulary.
 
-The five new sentences were all classified correctly, including "The film was not good at all", but they were clear-cut examples. A harder test (sarcasm, mixed opinions) would probably show more mistakes.
+The five ordinary new sentences were all classified correctly, including "The film was not good at all". The four harder sentences were a different story. Of the three that have a clear answer, only "I would not recommend this to anyone" was correct. "The service was not bad at all" was predicted negative, probably because the model sees *not* and *bad* as separate words and *bad* is a strong negative word. The sarcastic "Great, another delay. Just what I needed." was predicted positive, probably because of *great*. For the mixed sentence "The plot was boring but the acting was brilliant" the model said negative, but a human could argue for either label. These results show the main weakness of Bag-of-Words: it counts words and ignores order, so negation and sarcasm confuse it, even though accuracy on normal sentences is around 80%.
 
 The model has no understanding of word order, negation or context. This is the kind of limit the LLM labs address.
 
