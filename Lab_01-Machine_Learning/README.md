@@ -30,7 +30,8 @@ I printed positive and negative examples and plotted the most frequent words for
 ### 4-5. Split and Bag-of-Words
 80/20 stratified split: 2,385 training and 597 test sentences. `CountVectorizer` was fitted on the training set only, so no test information leaks in. The vocabulary has 4,576 words.
 
-![Split and BoW](Screenshots/05-split-and-bow.png)
+![Split](Screenshots/05-split.png)
+![BoW](Screenshots/05-bow.png)
 
 ### 6-7. Train and evaluate
 Logistic Regression and Linear SVM, scored with accuracy, precision, recall and F1.
