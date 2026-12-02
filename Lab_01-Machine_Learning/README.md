@@ -6,7 +6,7 @@ Lab 01: Sentiment analysis with text preprocessing, Bag-of-Words / TF-IDF and ma
 ## Objective
 To practise the basic NLP workflow: clean raw text, turn it into numbers, train a classifier and judge how well it works. I used the UCI *Sentiment Labelled Sentences* dataset (Amazon, IMDB and Yelp sentences labelled positive or negative). This lab is my baseline for the later LLM labs.
 
-Code: [notebook/sentiment_bow_tfidf.ipynb](notebook/sentiment_bow_tfidf.ipynb)
+Code: [notebook/sentiment_bow_tfidf.ipynb](Notebook/sentiment_bow_tfidf.ipynb)
 Tools: Python, Pandas, NumPy, NLTK, scikit-learn, Matplotlib
 
 ## Tasks and Implementation
