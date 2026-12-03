@@ -8,7 +8,19 @@ from pathlib import Path
 
 from langchain_core.tools import tool
 
-LAB5_DIR = Path(__file__).resolve().parents[2] / "Lab-05-RAG-Pipeline"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
+
+def find_lab5_folder():
+    """Find the Lab 5 folder whatever it is called (Lab-05-..., Lab_05-..., lab05...)."""
+    for folder in sorted(REPO_ROOT.iterdir()):
+        name = folder.name.lower().replace("_", "-")
+        if folder.is_dir() and name.startswith(("lab-05", "lab05")):
+            return folder
+    raise FileNotFoundError(f"Could not find the Lab 5 folder inside {REPO_ROOT}")
+
+
+LAB5_DIR = find_lab5_folder()
 sys.path.insert(0, str(LAB5_DIR))
 
 
