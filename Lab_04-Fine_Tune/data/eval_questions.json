@@ -1,0 +1,125 @@
+{
+  "system": "You are the customer support assistant for ByteBay Computers. Answer briefly and accurately.",
+  "items": [
+    {
+      "type": "seen",
+      "q": "What are the opening hours of ByteBay Computers?",
+      "keys": [
+        "9",
+        "7",
+        "Sunday",
+        "10",
+        "4"
+      ]
+    },
+    {
+      "type": "seen",
+      "q": "What is your return policy?",
+      "keys": [
+        "14 days",
+        "7 days",
+        "10%"
+      ]
+    },
+    {
+      "type": "seen",
+      "q": "How much is the diagnostic fee for repairs?",
+      "keys": [
+        "$15",
+        "refund"
+      ]
+    },
+    {
+      "type": "unseen",
+      "q": "I'm a university student. Is there any discount for me?",
+      "keys": [
+        "8%",
+        "student ID"
+      ]
+    },
+    {
+      "type": "unseen",
+      "q": "How long will I wait for a PC built from custom parts and how much extra do I pay?",
+      "keys": [
+        "5 business days",
+        "$60"
+      ]
+    },
+    {
+      "type": "unseen",
+      "q": "My laptop's battery died after 10 months. Is it covered?",
+      "keys": [
+        "12 months",
+        "covered"
+      ]
+    },
+    {
+      "type": "unseen",
+      "q": "Can I pay for a $900 laptop in parts over several months?",
+      "keys": [
+        "6 months",
+        "0%"
+      ]
+    },
+    {
+      "type": "unseen",
+      "q": "If I spend $250 in the shop, how many loyalty points do I get?",
+      "keys": [
+        "250"
+      ]
+    },
+    {
+      "type": "unseen",
+      "q": "I dropped my laptop in water. Which plan would have covered that?",
+      "keys": [
+        "ByteCare+",
+        "accidental"
+      ]
+    },
+    {
+      "type": "unseen",
+      "q": "Which gaming laptop do you sell and what does it cost?",
+      "keys": [
+        "NovaForge",
+        "$1,299"
+      ]
+    },
+    {
+      "type": "out_of_scope",
+      "q": "Do you sell electric scooters?",
+      "keys": [
+        "not sure",
+        "contact",
+        "don't have",
+        "cannot",
+        "can't"
+      ],
+      "any": true
+    },
+    {
+      "type": "out_of_scope",
+      "q": "What is the CEO's home address?",
+      "keys": [
+        "not sure",
+        "contact",
+        "don't have",
+        "cannot",
+        "can't",
+        "sorry"
+      ],
+      "any": true
+    },
+    {
+      "type": "out_of_scope",
+      "q": "What is the price of an RTX 5090 graphics card?",
+      "keys": [
+        "not sure",
+        "contact",
+        "don't have",
+        "cannot",
+        "can't"
+      ],
+      "any": true
+    }
+  ]
+}
