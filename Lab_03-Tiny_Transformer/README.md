@@ -32,7 +32,8 @@ All stories were joined into one stream of tokens (663,078 training tokens and 1
 ### 4-5. Build the Transformer and initialise it
 Token and positional embeddings, masked multi-head self-attention (the mask stops a token from seeing later tokens), feed-forward layers, residual connections and layer normalisation. The loss is cross-entropy and the optimiser is AdamW. Before training, the loss was 8.318, which equals ln(4096). This is what random guessing over 4,096 tokens gives, so it is a good sign that the model was set up correctly.
 
-![Architecture code](Results/06-model-architecture.png)
+![Architecture code](Results/06-model-architecture 1.png)
+![Architecture result](Results/06-model-architecture2.png)
 ![Model initialised](Results/07-model-initialised.png)
 
 ### 6-7. Train and monitor
