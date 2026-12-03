@@ -1,0 +1,13 @@
+langchain>=0.3
+langchain-core>=0.3
+langchain-ollama>=0.2
+pyautogui
+pygetwindow
+psutil
+# Part C (RAG tool) - same as Lab 5
+-r ../Lab-05-RAG-Pipeline/requirements.txt
+# Part D (Google Calendar)
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+tzdata
