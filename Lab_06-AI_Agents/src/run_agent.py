@@ -8,7 +8,7 @@ Run the Lab 6 agent with a chosen set of capabilities.
     python src/run_agent.py --profile d        # Part D : everything above + Google Calendar
     python src/run_agent.py --profile b --forget   # wipe long-term memory first
 
-Requires Ollama running with llama3.2:3b (and qwen3-embedding:0.6b for profiles c/d).
+Requires Ollama running with llama3.1:8b (and qwen3-embedding:0.6b for profiles c/d).
 """
 import argparse
 import sys
@@ -20,7 +20,7 @@ import memory
 import tools_basic
 from agent_loop import HumanMessage, SystemMessage, run_turn, trim_history
 
-MODEL = "llama3.2:3b"
+MODEL = "llama3.1:8b"
 
 
 def build_tools(profile: str) -> list:
