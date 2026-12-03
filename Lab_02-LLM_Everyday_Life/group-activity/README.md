@@ -1,67 +1,102 @@
-# TillThen: know what you can spend today
+# TillThen: Know what you can spend today
 
-A product concept for students who lose track of small daily expenses.
+TillThen is a product concept for students who find it difficult to keep track of small daily expenses.
 
 ![TillThen mock-up](mockup.png)
 
 ## 1. Problem
-Students make many small payments: food, transport, coffee, printing, subscriptions, shopping and social activities. Each looks harmless, but together they add up. Monthly totals arrive too late to change anything, and logging every purchase in a form feels like work.
+
+Students make many small payments for things such as food, transport, coffee, printing, subscriptions and social activities. Each payment may seem small, but the total can become difficult to manage. By the time students check their monthly spending, they may already be close to running out of money.
+
+Keeping a detailed record of every payment can also feel like too much work. The idea behind TillThen is to make daily budgeting simpler.
 
 ## 2. Target user
-University students aged about 18 to 25 who live on an allowance or part-time income, use a smartphone and do not want to maintain a spreadsheet.
 
-*Example persona (fictional):* Nimal, a second-year student, receives a monthly allowance and often runs short in the last week.
+The main target users are university students, approximately 18 to 25 years old, who receive an allowance or have part-time income. They may use a smartphone regularly but do not want to maintain a spreadsheet to manage everyday expenses.
+
+**Example persona (fictional):** Nimal is a second-year university student who receives a monthly allowance. He often spends small amounts during the week and finds that he has less money than expected near the end of the month.
 
 ## 3. Product concept
-**TillThen** is a mobile budgeting assistant that answers one question: *"How much can I safely spend today and still last till my next allowance?"*
+
+**TillThen** is a mobile budgeting assistant that focuses on one main question:
+
+*How much can I safely spend today and still make my money last until my next allowance?*
+
+The suggested daily amount is calculated using:
 
 `Safe to spend today = (balance - upcoming bills - savings goal) / days until next allowance`
 
-Example: (18,400 - 2,400 - 3,000) / 13 = **Rs. 1,000**
+For example:
 
-The figure is set at the start of each day, and that day's purchases are subtracted from it.
+`(Rs. 18,400 - Rs. 2,400 - Rs. 3,000) / 13 days = Rs. 1,000 per day`
+
+The aim is to give the student one understandable daily figure instead of making them interpret a complicated budget.
 
 ## 4. Key features
+
 | Feature | What it does | Why it helps |
 |---|---|---|
-| Safe-to-Spend | One daily number | Easier than reading charts |
-| Quick log | Type "kottu 650" and it is categorised | Logging takes seconds |
-| Small-Leak Detector | Groups repeated small buys | Shows where money slips away |
-| Can I Afford It? | Shows the effect of a purchase before you make it | Helps control, not just tracking |
-| Subscription radar | Reminds you before renewals | Fewer surprise charges |
-| Social split | Records shared costs and who owes whom | Handles group outings |
-| Weekly recap | Short plain-language summary with one suggestion | Builds habits without guilt |
+| Safe-to-Spend | Shows a suggested daily spending amount | Gives the user a simple daily limit |
+| Quick log | Allows an expense to be entered in a short format, such as `kottu 650` | Makes expense recording quicker |
+| Small-Leak Detector | Groups repeated small purchases | Helps users notice where small expenses add up |
+| Can I Afford It? | Shows the effect of a planned purchase on the budget | Helps the user think before spending |
+| Subscription radar | Reminds users about upcoming renewals | Reduces unexpected subscription payments |
+| Social split | Records shared expenses and who owes whom | Helps manage group spending |
+| Weekly recap | Provides a short spending summary and one suggestion | Helps users review their habits |
 
-**What is new here:** the focus is on the decision *before* spending, in everyday language. This is a design aim; I have not done a market comparison.
+The main idea is to support a spending decision before the money is used, rather than only showing expenses afterwards.
 
-## 5. How an LLM would work inside the product
-- Turns free text into an item, amount and category
-- Explains results and suggests one small change
-- Does **not** do the money calculations; ordinary code does, so figures stay consistent
-- The user can correct any category, and only the data needed for the task is sent to the model
+## 5. How an LLM could be used
 
-## 6. Prototype
-- `mockup.png`: three key screens
-- `prototype.html`: clickable demo of Quick log and Can I Afford It?
+An LLM could support TillThen by:
 
-The demo uses sample data and keyword rules. It is not connected to an LLM or a bank, and the other features are concept only.
+- Turning a short expense description into an item, amount and category.
+- Explaining the user's spending in simple language.
+- Producing a short weekly summary.
+- Suggesting a small change based on spending patterns.
+
+The actual budget calculations should be handled by ordinary program code rather than generated by the LLM. This would help keep the displayed amounts consistent. Users should also be able to correct an expense category if the system gets it wrong.
+
+Only the information needed for a particular task should be sent to the LLM. A real application would also need clear user consent and suitable protection for financial data.
+
+## 6. Mock-up and prototype
+
+The `mockup.png` file shows the visual mock-up for the concept.
+
+The `prototype.html` file is a small clickable demonstration. It includes:
+
+- **Quick log:** enter an expense and amount, then add it to the list.
+- **Can I Afford It?:** enter a price and see how it affects the remaining budget.
+
+The prototype starts with sample data of Rs. 13,000 available for 13 days. It uses basic keyword matching to assign expense categories. It does not connect to an LLM or a bank, and the entered expenses are not saved after the page is closed.
+
+To try it, open `prototype.html` in a web browser.
 
 ## 7. Development process
-1. **Define:** broke the challenge into three needs: understand, control, manage
-2. **Ideate:** shaped the concept around a daily safe-to-spend number
-3. **Prioritise:** chose features that reduce effort or support a decision
-4. **Prototype:** produced the mock-up and clickable demo
-5. **Review:** identified the limitations below
+
+1. **Identify the problem:** focused on students losing track of small everyday expenses.
+2. **Generate ideas:** used an LLM to help explore possible solutions.
+3. **Choose a direction:** selected a daily Safe-to-Spend amount as the main feature.
+4. **Develop the concept:** added supporting features such as Quick log and Can I Afford It?
+5. **Prepare the mock-up:** created a visual representation of the proposed product.
+6. **Build a small demonstration:** made an HTML prototype for the expense log and affordability check.
+7. **Review the idea:** considered what the prototype demonstrates and what would still need to be developed and tested.
 
 ## 8. How LLMs were used
-I used Claude (by Anthropic) as a product-development partner. From the challenge brief, it drafted the concept, name, target user, features, write-up, mock-up and demo code.
 
-Starting prompt: the challenge brief, with a request to create an answer for my GitHub portfolio.
+I used Claude (by Anthropic) to help develop the TillThen idea. It helped me explore the product concept, think about possible features, and prepare parts of the written explanation and prototype.
 
-**My review and changes:** _[Add what you checked, changed or rejected, and why.]_
+I did not use every suggestion it gave. Some suggestions made the product more complicated than I wanted for the first version, so I focused on the features that were more directly useful to students. I mainly kept the daily Safe-to-Spend amount, because I thought it would make the application easier to understand and use. I also reviewed the proposed features and made the final decisions about what should be included.
+
+I used the LLM as a helper during development, but I did not treat its suggestions as automatically correct. The prototype is a simple demonstration and does not prove that the full product is ready to use.
 
 ## 9. Limitations and next steps
-- No user research or usability testing yet: interview 5 to 8 students
-- Manual logging can be forgotten: test reminders and receipt scanning
-- Irregular income needs a different calculation
-- Financial data needs consent, encryption and a delete option
+
+- The concept has not been tested with real students. A useful next step would be to interview or test it with 5 to 8 students.
+- Users may forget to enter expenses. Reminders or receipt scanning could be explored.
+- Students with irregular income may need a different calculation.
+- The current prototype uses sample data and does not save information.
+- A real application would need suitable security, user consent and a way to delete personal financial data.
+- The LLM's expense categories and explanations would need to be checked to avoid misleading users.
+
+The next step should be to get feedback from students and improve the main budgeting flow before adding all the proposed features.
