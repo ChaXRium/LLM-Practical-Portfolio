@@ -28,8 +28,8 @@ Code is in [src/](src/):
 ### Part A exercise - more tools
 `python src/run_agent.py --profile a2`, then the six test queries from the lab sheet.
 
-![Six queries](screenshots/02a-six-queries1.png)
-![Six queries](screenshots/02b-six-queries2.png)
+![Six queries](screenshots/02-six-queries1.png)
+![Six queries](screenshots/02-six-queries2.png)
 
 ### Part B - Memory
 `python src/run_agent.py --profile b`. Facts the user tells the agent are saved in SQLite and found later with the memory search tool. Short-term memory is the recent chat (the last 12 messages); working memory is the tool results of the current turn. The screenshot shows three runs: telling the agent my name, restarting the agent and asking again, and then asking the same question in the profile without memory.
