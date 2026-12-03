@@ -1,2 +1,2 @@
-Place your university PDFs (e.g. `handbook.pdf`) here, then run `python src/ingest.py`.
-PDF/DOCX/TXT files in this folder are git-ignored (copyright and size).
+Put the university handbook PDF here, or upload it through the Streamlit app.
+PDF files are not uploaded to GitHub.

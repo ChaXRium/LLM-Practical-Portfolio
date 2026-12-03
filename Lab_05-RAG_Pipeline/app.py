@@ -47,6 +47,14 @@ with st.sidebar:
             st.warning("Please select PDF files first.")
 
     st.divider()
+    # added by me: choose how chunks are retrieved
+    mode = st.radio(
+        "Retrieval mode",
+        ["rerank", "basic", "hybrid", "hybrid_rerank"],
+        help="rerank = lecturer's version. hybrid = vector + BM25 keyword search."
+    )
+
+    st.divider()
     st.subheader("Stored Documents")
 
     documents = list_documents()
@@ -97,7 +105,7 @@ if question:
     with st.chat_message("assistant"):
         with st.spinner("Searching university documents..."):
             try:
-                result = ask_university(question)
+                result = ask_university(question, mode)
 
                 st.markdown(result["answer"])
 

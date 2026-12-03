@@ -1,0 +1,66 @@
+[
+  {"question": "Which universities has the Faculty of Computing partnered with for international degrees?",
+   "keywords": ["University College Dublin", "Plymouth", "Victoria University"],
+   "answer_keywords": ["Dublin", "Plymouth", "Victoria"], "answerable": true},
+
+  {"question": "What is the faculty's phone number and email address?",
+   "keywords": ["0115446000", "soc@nsbm.lk"],
+   "answer_keywords": ["0115446000", "soc@nsbm.lk"], "answerable": true},
+
+  {"question": "Which Computer Science module covers Computational Theory?",
+   "keywords": ["CS303.3", "Computational Theory"],
+   "answer_keywords": ["CS303.3"], "answerable": true},
+
+  {"question": "What is the module code of the Computer Science Honours Award Project?",
+   "keywords": ["CS401.6", "Honours Award Project"],
+   "answer_keywords": ["CS401.6"], "answerable": true},
+
+  {"question": "What career options are listed for the Computer Networks degree?",
+   "keywords": ["Network Administrator", "VoIP Engineer"],
+   "answer_keywords": ["Network Administrator", "VoIP"], "answerable": true},
+
+  {"question": "How many years does the BSc in Multimedia take?",
+   "keywords": ["3 Years", "Multimedia"],
+   "answer_keywords": ["3"], "answerable": true},
+
+  {"question": "What is the final year project module of the Management Information Systems degree?",
+   "keywords": ["IS405.6", "MIS Special Award Project"],
+   "answer_keywords": ["IS405.6"], "answerable": true},
+
+  {"question": "Which Computer Networks module covers network security?",
+   "keywords": ["CN204.3", "Network Security"],
+   "answer_keywords": ["CN204.3"], "answerable": true},
+
+  {"question": "Which Computer Networks module covers intrusion prevention and detection?",
+   "keywords": ["CN403.3", "Intrusion Prevention"],
+   "answer_keywords": ["CN403.3"], "answerable": true},
+
+  {"question": "Is Artificial Intelligence a core or an elective module in Computer Science year 4?",
+   "keywords": ["CS403.3", "Artificial Intelligence", "CS401.6"],
+   "answer_keywords": ["CS403.3", "core"], "answerable": true},
+
+  {"question": "Is Business Policy and Strategy core or elective in Software Engineering?",
+   "keywords": ["BS401.3", "SE401.6"],
+   "answer_keywords": ["core"], "answerable": true,
+   "note": "Same module is an elective in Computer Science, so the programme matters."},
+
+  {"question": "What is the name of module IS202.3 in the Management Information Systems degree?",
+   "keywords": ["IS202.3", "Foundations of Information Systems", "Enterprise Systems"],
+   "answer_keywords": ["Foundations of Information Systems", "Enterprise Systems"], "answerable": true,
+   "note": "The handbook gives two different names for the same code. A good answer mentions both."},
+
+  {"question": "Is Information Assurance and Security (CS306.3) core or elective in the Management Information Systems degree?",
+   "keywords": ["CS306.3", "IS302.3", "Elective"],
+   "answer_keywords": ["elective"], "answerable": true,
+   "note": "CS306.3 appears in four programmes, core in some and elective in others."},
+
+  {"question": "Which degree programmes offer the Cryptography module?",
+   "keywords": ["CS302.3", "Cryptography"],
+   "answer_keywords": ["Computer Science", "Computer Networks"], "answerable": true,
+   "note": "Needs several chunks; the programme name is not in the same chunk as the module table."},
+
+  {"question": "What are the tuition fees for the BSc (Hons) in Computer Science?", "answerable": false},
+  {"question": "When does the next semester start?", "answerable": false},
+  {"question": "What is the pass mark for a module?", "answerable": false},
+  {"question": "Does the university offer scholarships?", "answerable": false}
+]
