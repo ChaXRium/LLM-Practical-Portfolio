@@ -17,7 +17,7 @@ from sentence_transformers import CrossEncoder
 from ingest import get_vectorstore
 
 llm = ChatOllama(
-    model="llama3.2:3b",
+    model="llama3.1:8b",
     temperature=0
 )
 
