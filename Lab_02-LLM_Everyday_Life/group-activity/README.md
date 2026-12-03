@@ -2,7 +2,7 @@
 
 A product concept for students who lose track of small daily expenses.
 
-![TillThen mock-up](screenshots/mockup.png)
+![TillThen mock-up](mockup.png)
 
 ## 1. Problem
 Students make many small payments: food, transport, coffee, printing, subscriptions, shopping and social activities. Each looks harmless, but together they add up. Monthly totals arrive too late to change anything, and logging every purchase in a form feels like work.
