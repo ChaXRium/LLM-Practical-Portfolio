@@ -26,12 +26,6 @@ To use an LLM to design a product for a real student problem, and to learn how t
 ### Mock-up
 ![Mock-up](screenshots/mockup.png)
 
-### LLM conversation
-![First prompt](screenshots/01-first-prompt.png)
-![Improved prompt](screenshots/02-improved-prompt.png)
-![Chosen idea](screenshots/03-chosen-idea.png)
-![Concept details](screenshots/04-concept-details.png)
-
 Group activity files:
 - [group-members.md](group-activity/group-members.md)
 - [activity-outcomes.md](group-activity/activity-outcomes.md)
