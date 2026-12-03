@@ -8,60 +8,60 @@ To understand how a language model works by building one. I wrote the Transforme
 
 Code: [Notebook/Lab03_Tiny_Transformer.ipynb](Notebook/Lab03_Tiny_Transformer.ipynb)
 
-**Hardware note:** I ran this on a Windows laptop with **no GPU (CPU only)**. The notebook detected this and automatically used its smaller settings: 3,000 training stories and 500 validation stories, a context length of 128 tokens, an embedding size of 128 and 60 training steps per epoch. The model has 1.33 million parameters, and the main training run of 8 epochs took about 3.5 minutes (209 s). A GPU would allow a larger model and more data, so the results here are weaker than a full run.
+**Hardware note:** I ran this on a Windows laptop with **no GPU (CPU only)**. The notebook detected this and automatically used its smaller settings: 3,000 training stories and 500 validation stories, a context length of 128 tokens, an embedding size of 128 and 60 training steps per epoch. The model has 1.33 million parameters, and the main training run of 8 epochs took about 3.5 minutes (209 s). A GPU would allow a larger model and more data, so the Results here are weaker than a full run.
 
 ## Tasks and Implementation
 
 ### 1. Load and explore the dataset
 Loaded `roneneldan/TinyStories` from Hugging Face: 2,119,719 training stories and 21,990 validation stories. I looked at several stories and, using a sample of the first 5,000, measured their length: on average 835 characters and 162 words per story (median 776 characters, 150 words; the longest has 4,123 characters). The stories use very simple words and sentences, with names such as Lily and Tim.
 
-![Setup](results/01-setup-gpu.png)
-![Stories](results/02-dataset-stories.png)
-![Story lengths](results/03-length-chart.png)
+![Setup](Results/01-setup-gpu.png)
+![Stories](Results/02-dataset-stories.png)
+![Story lengths](Results/03-length-chart.png)
 
 ### 2. Preprocess the text
 Used a subset of the stories and trained a small byte-level BPE tokenizer with a vocabulary of 4,096 tokens. The test sentence "Once upon a time, a little girl named Lily found a shiny red ball." (66 characters) became 16 tokens. The `Ġ` symbol in the tokens marks a space before the word.
 
-![Tokenizer](results/04-tokenizer.png)
+![Tokenizer](Results/04-tokenizer.png)
 
 ### 3. Prepare the training data
 All stories were joined into one stream of tokens (663,078 training tokens and 102,851 validation tokens). The input is a window of tokens and the target is the same window shifted by one token, so every position learns to predict the next token.
 
-![Training pairs](results/05-training-pairs.png)
+![Training pairs](Results/05-training-pairs.png)
 
 ### 4-5. Build the Transformer and initialise it
 Token and positional embeddings, masked multi-head self-attention (the mask stops a token from seeing later tokens), feed-forward layers, residual connections and layer normalisation. The loss is cross-entropy and the optimiser is AdamW. Before training, the loss was 8.318, which equals ln(4096). This is what random guessing over 4,096 tokens gives, so it is a good sign that the model was set up correctly.
 
-![Architecture code](results/06-model-architecture.png)
-![Model initialised](results/07-model-initialised.png)
+![Architecture code](Results/06-model-architecture.png)
+![Model initialised](Results/07-model-initialised.png)
 
 ### 6-7. Train and monitor
 Each step does a forward pass, computes the cross-entropy loss, runs backpropagation and updates the weights. Training and validation loss were recorded every epoch.
 
-![Training log](results/08-training-log.png)
-![Loss curves](results/09-loss-curves.png)
+![Training log](Results/08-training-log.png)
+![Loss curves](Results/09-loss-curves.png)
 
 ### 8. Evaluate
 Validation loss and perplexity.
 
-![Evaluation](results/10-evaluation-perplexity.png)
+![Evaluation](Results/10-evaluation-perplexity.png)
 
 ### 9. Generate stories
 Prompts such as "Once upon a time", and the same prompt with three temperatures.
 
-![Generated stories](results/11-generated-stories.png)
-![Temperature](results/12-temperature.png)
+![Generated stories](Results/11-generated-stories.png)
+![Temperature](Results/12-temperature.png)
 
 ### 10. Change the model settings
 Changed the number of layers, the number of heads and the number of epochs one at a time. These runs were shorter than the main run (36 steps per epoch), so they should only be compared with each other.
 
-![Experiments](results/13-experiments-table.png)
-![Experiment chart](results/14-experiment-chart.png)
+![Experiments](Results/13-experiments-table.png)
+![Experiment chart](Results/14-experiment-chart.png)
 
 ### 11. Save the model
 Saved the weights and configuration in one file (5.6 MB) and the tokenizer in another, then loaded the model again to check it generates the same text.
 
-![Model saved](results/15-model-saved.png)
+![Model saved](Results/15-model-saved.png)
 
 The optional Gradio chat window was not done.
 
