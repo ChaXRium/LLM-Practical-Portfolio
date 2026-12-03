@@ -28,8 +28,7 @@ To use an LLM to design a product for a real student problem, and to learn how t
 
 Group activity files:
 - [group-members.md](group-activity/group-members.md)
-- [activity-outcomes.md](group-activity/activity-outcomes.md)
-- [discussion-summary.md](group-activity/discussion-summary.md)
+- [discussion-summary.md](group-activity/README.md)
 
 ## Observations
 
