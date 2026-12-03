@@ -6,7 +6,7 @@ Lab 03: Building, training and testing a small Transformer on the TinyStories da
 ## Objective
 To understand how a language model works by building one. I wrote the Transformer parts myself in PyTorch (embeddings, masked multi-head attention, feed-forward layers, residual connections, layer normalisation), trained it to predict the next token, measured loss and perplexity, generated stories and tested different model settings.
 
-Code: [notebooks/Lab03_Tiny_Transformer.ipynb](notebooks/Lab03_Tiny_Transformer.ipynb)
+Code: [Notebook/Lab03_Tiny_Transformer.ipynb](Notebook/Lab03_Tiny_Transformer.ipynb)
 
 **Hardware note:** I ran this on a Windows laptop with **no GPU (CPU only)**. The notebook detected this and automatically used its smaller settings: 3,000 training stories and 500 validation stories, a context length of 128 tokens, an embedding size of 128 and 60 training steps per epoch. The model has 1.33 million parameters, and the main training run of 8 epochs took about 3.5 minutes (209 s). A GPU would allow a larger model and more data, so the results here are weaker than a full run.
 
@@ -68,7 +68,7 @@ The optional Gradio chat window was not done.
 ### How to run
 ```
 pip install torch datasets tokenizers matplotlib pandas
-jupyter notebook notebooks/Lab03_Tiny_Transformer.ipynb
+jupyter notebook Notebook/Lab03_Tiny_Transformer.ipynb
 ```
 
 ## Results and Evidence
