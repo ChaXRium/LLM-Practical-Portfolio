@@ -58,6 +58,7 @@ Changed the number of layers, the number of heads and the number of epochs one a
 
 ![Experiments](Results/13-experiments-table.png)
 ![Experiment chart](Results/14-experiment-chart.png)
+![Experiment chart](Results/14-experiment-chart 1.png)
 
 ### 11. Save the model
 Saved the weights and configuration in one file (5.6 MB) and the tokenizer in another, then loaded the model again to check it generates the same text.
